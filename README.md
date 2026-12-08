@@ -73,10 +73,32 @@ the application.
 - Automated manufacturing
 - Bakery product defect detection
 - Industrial quality control
-
 ## Project Screenshots
 
-Screenshots will be added soon.
+### 1. Application Interface
+
+![Application Interface](application-interface.png)
+
+### 2. Dataset Processing
+
+![Dataset Processing](dataset-processing.png)
+
+### 3. Model Performance Results
+
+![Model Results](model-results.png)
+
+### 4. CNN Confusion Matrix
+
+![Confusion Matrix](cnn-confusion-matrix.png)
+
+### 5. CNN ROC Curve
+
+![ROC Curve](cnn-roc-curve.png)
+
+### 6. Defect Prediction
+
+![Defect Prediction](defect-prediction.png)
+
 
 ## Author
 
