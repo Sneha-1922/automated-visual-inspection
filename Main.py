@@ -1038,7 +1038,7 @@ def predict():
 
     filename = filedialog.askopenfilename(
         initialdir=os.path.join(
-            BASE_DIR, "testImages"
+            BASE_DIR, "testimages"
         ),
         filetypes=[
             ("Image Files", "*.jpg *.jpeg *.png *.bmp"),
@@ -1406,7 +1406,7 @@ mlpButton.config(font=ff)
 
 modelButton = Button(
     main,
-    text="Train ResNet-CNN Model",
+    text="Train CNN Model",
     command=ResNet_cnnModel
 )
 
